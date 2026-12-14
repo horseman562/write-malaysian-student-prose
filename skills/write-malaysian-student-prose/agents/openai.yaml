@@ -1,0 +1,14 @@
+interface:
+  display_name: Malaysian Student Prose
+  short_description: Clear, grounded English for student proposals
+  default_prompt: Use $write-malaysian-student-prose to revise my proposal in clear
+    Malaysian university student English while keeping my facts and voice.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
